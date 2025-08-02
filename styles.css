@@ -1,0 +1,157 @@
+ /* Basic Reset */
+ * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+
+  body {
+    font-family: Arial, sans-serif;
+  }
+
+  /* Navbar */
+  #navbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background-color: #555;
+    color: white;
+    padding: 1rem;
+    display: flex;
+    justify-content: flex-end;
+  }
+
+  #navbar ul{
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    justify-content: flex-end;
+  }
+
+  #navbar li{
+    margin-left: 20px;
+
+  }
+  #navbar a {
+    display: block;
+    color: white;
+    text-decoration: none;
+    padding: 10px;
+    font-size: 25px;
+  }
+
+  #navbar a:hover {
+    background-color: #555;
+  }
+
+  /* Welcome Section */
+  #welcome-section {
+    height: 100vh;
+    background: linear-gradient(to right, #667eea, #764ba2);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    text-align: center;
+    padding: 2rem;
+    font-size: 25px;
+  }
+
+  #welcome-section h1{
+    font-size: 3em;
+    margin-bottom: 20px;
+  }
+
+  #welcome-section p{
+    color: #555;
+  }
+
+  /* Projects Section */
+  #projects {
+    padding: 80px 20px;
+    text-align: center;
+    background-color: #ddd;
+  }
+
+  .projects-grid{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    grid-gap: 30px;
+    margin-top: 40px;
+    max-width: 1200px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .project-tile {
+    background-color: white;
+    box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.1);
+    border-radius: 5px;
+    overflow: hidden;
+  }
+
+  .project-tile img {
+    width: 100%;
+    display: block;
+    height: auto;
+}
+
+  .project-details {
+    padding: 20px;
+}
+
+  .project-tile a {
+    text-decoration: none;
+    color: #764ba2;
+    font-weight: bold;
+    font-size: larger;
+  }
+
+  .project-details a {
+    text-decoration: none;
+    color: #333;
+    font-weight: bold;
+    
+}
+
+  .project-details a:hover {
+    color: #007bff;
+    
+}
+
+/* Footer */
+footer {
+  background-color: #333;
+  color: white;
+  text-align: center;
+  padding: 20px;
+  position: relative;
+  bottom: 0;
+  width: 100%;
+}
+
+/* Media Query for smaller screens */
+@media (max-width: 768px) {
+  #navbar ul {
+      justify-content: center;
+  }
+
+  #navbar li {
+      margin-left: 10px;
+      margin-right: 10px;
+  }
+
+  #welcome-section h1 {
+      font-size: 2.5em;
+  }
+
+  .projects-grid {
+      grid-template-columns: 1fr;
+  }
+}
+  
+
+ 
